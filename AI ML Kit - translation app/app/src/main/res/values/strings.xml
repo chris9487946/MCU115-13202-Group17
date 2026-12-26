@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AI 離線翻譯機</string>
+    <string name="translated_text_hint">翻譯結果將顯示於此…</string>
+    <string name="downloaded_models_label">已下載離線語言包: %1$s</string>
+    <string name="translate_progress">正在翻譯中…</string>
+    <string name="delete_model">刪除語言包</string>
+    <string name="download_model">下載語言包</string>
+    <string name="unknown_error">發生未知錯誤。</string>
+    <string name="source_text_hint">請輸入文字，或點擊下方麥克風語音輸入…</string>
+
+    <string name="title_app">AI ML Kit 離線翻譯機</string>
+    <string name="subtitle_app">多國語言離線翻譯・語音輸入與朗讀</string>
+    <string name="speech_input">語音輸入</string>
+    <string name="clear_text">清除</string>
+    <string name="copy_text">複製</string>
+    <string name="speak_text">朗讀</string>
+    <string name="copied_to_clipboard">已複製翻譯結果到剪貼簿</string>
+    <string name="speech_not_supported">此裝置不支援語音識別功能</string>
+    <string name="tts_not_supported">此語言暫不支援語音朗讀</string>
+    <string name="model_downloaded">已下載</string>
+    <string name="model_not_downloaded">未下載 (點擊下載)</string>
+</resources>

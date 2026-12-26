@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\7.5\\com.google.mlkit.samples.nl.translate.app-mergeDebugResources-37:\\layout\\activity_translate_main.xml",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\7.5\\com.google.mlkit.samples.nl.translate.app-main-40:\\layout\\activity_translate_main.xml"
+    },
+    {
+        "merged": "com.google.mlkit.samples.nl.translate.app-mergeDebugResources-37:/layout/translate_fragment.xml",
+        "source": "com.google.mlkit.samples.nl.translate.app-main-40:/layout/translate_fragment.xml"
+    },
+    {
+        "merged": "com.google.mlkit.samples.nl.translate.app-mergeDebugResources-37:/layout/activity_translate_main.xml",
+        "source": "com.google.mlkit.samples.nl.translate.app-main-40:/layout/activity_translate_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\7.5\\com.google.mlkit.samples.nl.translate.app-mergeDebugResources-37:\\layout\\translate_fragment.xml",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\7.5\\com.google.mlkit.samples.nl.translate.app-main-40:\\layout\\translate_fragment.xml"
+    }
+]

@@ -1,6 +1,0 @@
-<resources>
-    <string name="app_name">MajorCityTemp</string>
-    <string name="select_city">選擇縣市</string>
-    <string name="get_weather">Get Weather</string>
-    <string name="open_weather_api_key" translatable="false">YOUR_OPENWEATHERMAP_API_KEY</string>
-</resources>

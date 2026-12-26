@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="28dp"
+    android:background="#FAF8FF">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Major City Weather"
+        android:textColor="#25212D"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="36dp" />
+
+    <Spinner
+        android:id="@+id/citySpinner"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:spinnerMode="dropdown"
+        android:padding="8dp" />
+
+    <Button
+        android:id="@+id/getWeatherButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Get Weather"
+        android:textAllCaps="false"
+        android:layout_marginTop="28dp"
+        android:backgroundTint="#6750A4"
+        android:textColor="#FFFFFF" />
+
+    <TextView
+        android:id="@+id/statusText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="請選擇縣市，再按下 Get Weather"
+        android:textColor="#625D6B"
+        android:textSize="14sp"
+        android:layout_marginTop="24dp" />
+</LinearLayout>

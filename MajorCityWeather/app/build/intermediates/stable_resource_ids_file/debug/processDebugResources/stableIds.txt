@@ -1,0 +1,5 @@
+com.example.majorcityweather:layout/activity_main = 0x7f020000
+com.example.majorcityweather:id/statusText = 0x7f010002
+com.example.majorcityweather:id/getWeatherButton = 0x7f010001
+com.example.majorcityweather:style/AppTheme = 0x7f030000
+com.example.majorcityweather:id/citySpinner = 0x7f010000

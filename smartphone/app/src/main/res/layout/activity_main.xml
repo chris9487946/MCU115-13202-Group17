@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="24dp" android:gravity="center_horizontal">
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_marginTop="40dp" android:text="@string/title" android:textStyle="bold" android:textSize="20sp" />
+    <TextView android:id="@+id/statusText" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_marginTop="8dp" android:textStyle="bold" android:textSize="15sp" />
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="170dp"
+        android:layout_marginTop="150dp" android:background="@drawable/timer_card"
+        android:gravity="center" android:orientation="vertical">
+        <TextView android:id="@+id/timeText" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textColor="@color/red" android:textSize="46sp" android:textStyle="bold" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:text="@string/remaining_time" android:textSize="12sp" />
+    </LinearLayout>
+
+    <Space android:layout_width="1dp" android:layout_height="0dp" android:layout_weight="1" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+        <Button android:id="@+id/startButton" android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:text="@string/start_focus" />
+        <Space android:layout_width="12dp" android:layout_height="1dp" />
+        <Button android:id="@+id/stopButton" android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:text="@string/stop" />
+    </LinearLayout>
+</LinearLayout>
